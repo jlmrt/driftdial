@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "jlmrt.driftdial",
+  "name": "DriftDial",
+  "version": "1.0.0",
+  "author": "jlmrt",
+  "description": "Listen to SomaFM from the Omarchy bar.",
+  "license": "MIT",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "DriftDial",
+    "description": "Browse SomaFM stations, save favorites, and switch audio outputs.",
+    "category": "Media",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
